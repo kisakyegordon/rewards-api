@@ -1,4 +1,10 @@
 package com.rewards.rewards_api.model;
 
-public class RewardSummary {
-}
+import java.util.Map;
+
+public record RewardSummary(
+        String customerId,
+        String customerName,
+        Map<String, Integer> monthlyPoints,
+        int totalPoints
+) {}
